@@ -1,0 +1,10 @@
+[
+  {
+    "id": "markdown_parser",
+    "name": "Local Markdown Parser",
+    "version": "1.0.0",
+    "description": "Scans page for Markdown text and renders it locally using the python backend server.",
+    "logo": "logos/markdown_parser.jpg",
+    "download_url": "https://cl-andro.github.io/cl-extension/zips/markdown_parser.zip"
+  }
+]
